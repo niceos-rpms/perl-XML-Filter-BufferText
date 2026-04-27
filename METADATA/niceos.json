@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-xml-filter-buffertext:perl-xml-filter-buffertext:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Test::More)",
+      "perl(XML::SAX::Base)",
+      "perl(base)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(XML::SAX::Base)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-XML-Filter-BufferText@1.01-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7974da5c54e39710297a7e75ca2ea73b3a11c3024542c84d26bb4ef898afd410",
+  "metadata_format": 2,
+  "package_dir": "perl-XML-Filter-BufferText",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-XML-Filter-BufferText.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "XML-Filter-BufferText-1.01.tar.gz",
+        "gost12": "248261036d38fa5fedba3a2b2e0d98e6813d3a7a83741e8b8bc472c4e13c7990",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "XML-Filter-BufferText-1.01.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/XML/XML-Filter-BufferText-1.01.tar.gz",
+        "sha256": "8fd2126d3beec554df852919f4739e689202cbba6a17506e9b66ea165841a75c",
+        "size": 2269,
+        "token": "https://cpan.metacpan.org/modules/by-module/XML/XML-Filter-BufferText-1.01.tar.gz",
+        "wanted": "XML-Filter-BufferText-1.01.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.01-1",
+    "gost12": "99bb8e4672a90ded6c468f33254f51051af87a3379e92a406f176561052b947d",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-XML-Filter-BufferText",
+    "preprocessed_sha256": "e7b9493af31591a09cb82503caffa525797c1aea17b7cf90b3ce8297b26879d1",
+    "release": "1",
+    "sha256": "50437c0db6b5eeedb1e1410e4adc124080c9b1ad4ba2fd3aa490c150c6fbc9fd",
+    "summary": "Filter to buffer characters() into one SAX event",
+    "url": "https://metacpan.org/release/XML-Filter-BufferText",
+    "version": "1.01"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

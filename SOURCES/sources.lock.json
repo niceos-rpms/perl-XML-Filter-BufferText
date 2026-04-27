@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "XML-Filter-BufferText-1.01.tar.gz",
+      "gost12": "248261036d38fa5fedba3a2b2e0d98e6813d3a7a83741e8b8bc472c4e13c7990",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "XML-Filter-BufferText-1.01.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/XML/XML-Filter-BufferText-1.01.tar.gz",
+      "sha256": "8fd2126d3beec554df852919f4739e689202cbba6a17506e9b66ea165841a75c",
+      "size": 2269,
+      "token": "https://cpan.metacpan.org/modules/by-module/XML/XML-Filter-BufferText-1.01.tar.gz",
+      "wanted": "XML-Filter-BufferText-1.01.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-XML-Filter-BufferText",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.01-1",
+    "name": "perl-XML-Filter-BufferText",
+    "release": "1",
+    "version": "1.01"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-XML-Filter-BufferText.spec",
+    "gost12": "99bb8e4672a90ded6c468f33254f51051af87a3379e92a406f176561052b947d",
+    "preprocessed_sha256": "e7b9493af31591a09cb82503caffa525797c1aea17b7cf90b3ce8297b26879d1",
+    "sha256": "50437c0db6b5eeedb1e1410e4adc124080c9b1ad4ba2fd3aa490c150c6fbc9fd"
+  }
+}
